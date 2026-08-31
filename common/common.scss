@@ -1,0 +1,1251 @@
+/* =============================================
+   COMMON CSS - GLOBAL STYLES
+   ============================================= */
+
+/* ============================================================
+   404 PAGE
+   ============================================================ */
+/* Topic Titles on 404 Page */
+.page-not-found-topics .not-found-topic a:first-child {
+    color: #e7e9ea !important;
+    font-weight: bold !important;
+}
+/* Category Badge Names on 404 Page */
+.page-not-found-topics .not-found-topic .badge-category__name {
+    color: #909898 !important;
+}
+/* "More..." Buttons on 404 Page */
+.page-not-found-topics .btn-default {
+    color: #e7e9ea !important;
+    font-weight: bold !important;
+}
+
+/* ============================================================
+   UNIFY USER GROUP / RANK COLORS
+   ============================================================ */
+.topic-meta-data .user-title,
+.topic-meta-data .user-title .user-group,
+.topic-meta-data .user-title a,
+.names .user-title {
+    color: #6e7781 !important;
+    font-weight: normal;
+}
+.user-group.trigger-group-card {
+    color: #6e7781 !important;
+}
+.user-group.trigger-group-card:hover {
+    color: #6e7781 !important;
+   
+}
+
+/* ============================================================
+   NEW USER USERNAME COLOR
+   ============================================================ */
+.username.new-user a,
+.username.new-user a:visited {
+    color: #6e7781 !important;
+}
+.names .first.username a,
+.names .first.username a:visited {
+    color: #9197A1 !important;
+}
+
+/* ============================================================
+   STANDARD USERNAME COLOR (Non-New Users & Staff)
+   ============================================================ */
+.names .first.full-name a,
+.names .first.full-name a:visited,
+.names .first.username.staff a,
+.names .first.username.staff a:visited,
+.names .first.username.admin a,
+.names .first.username.admin a:visited,
+.names .first.username.moderator a,
+.names .first.username.moderator a:visited {
+    color: #B5B9C4 !important;
+}
+
+/* ============================================================
+   ANONYMOUS USERNAME COLOR
+   ============================================================ */
+.names .first.full-name a[data-user-card^="anonymous"],
+.names .first.full-name a[data-user-card^="anonymous"]:visited,
+.names .username a[data-user-card^="anonymous"],
+.username a[data-user-card^="anonymous"] {
+    color: #6e7781 !important;
+}
+
+/* ============================================================
+   GENERAL LAYOUT
+   ============================================================ */
+.topic-category {
+    margin-bottom: 8px;
+}
+.topic-post.sticky-avatar .topic-avatar {
+    margin: 0 !important;
+}
+
+/* Unread Posts Number */
+.badge-notification.unread-posts {
+    background-color: transparent !important;
+    border-radius: 0;
+    padding: 0;
+    min-width: 0;
+    color: #A200AD !important;
+    font-weight: bold;
+}
+
+/* ============================================================
+   CATEGORY LIST HEADERS & TOPIC COUNTS
+   ============================================================ */
+.category-list thead th.category span,
+.category-list thead th.topics {
+    color: #9197A1 !important;
+}
+.category-list tbody td.topics .value {
+    color: #9197A1 !important;
+}
+.category-list .category-description {
+    color: #9197A1 !important;
+}
+
+/* ============================================================
+   CHAT INTERFACE STYLES
+   ============================================================ */
+
+/* 1. Chat Header & Toggle Icons */
+.header-dropdown-toggle.chat-header-icon a.btn-flat {
+  background: none !important;
+}
+.header-dropdown-toggle.chat-header-icon a.btn-flat svg {
+  fill: #303437 !important;
+}
+.header-dropdown-toggle.chat-header-icon a.btn-flat:hover,
+.header-dropdown-toggle.chat-header-icon a.btn-flat[aria-expanded="true"],
+.header-dropdown-toggle.chat-header-icon a.btn-flat.active {
+  background: none !important;
+}
+.header-dropdown-toggle.chat-header-icon a.btn-flat:hover svg,
+.header-dropdown-toggle.chat-header-icon a.btn-flat[aria-expanded="true"] svg,
+.header-dropdown-toggle.chat-header-icon a.btn-flat.active svg {
+  fill: #A200AD !important;
+}
+
+/* 2. Chat Message Containers & Hover States */
+.chat-message-container:hover,
+.chat-message-container:hover *,
+.chat-message:hover,
+.chat-message-container.is-by-current-user.-persisted.-processed.-active > .chat-message {
+  background: transparent !important;
+  background-color: #000 !important;
+}
+
+/* Deleted Message States */
+.chat-message-container.-deleted:hover,
+.chat-message-container.-deleted:hover > .chat-message,
+.chat-message-container.-deleted:hover > .chat-message * {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+.chat-message-container.is-by-current-user.-last-read.-persisted.-processed.-deleted,
+.chat-message-container.is-by-current-user.-last-read.-persisted.-processed.-deleted * {
+  background-color: transparent !important;
+}
+
+/* Username Hierarchy */
+.chat-message-info__username__name {
+  color: #D4D6DC !important;
+}
+
+
+
+/* 4. Chat Drawer */
+.chat-drawer .chat-drawer-container {
+  border: 1px solid #4b0246;
+  box-shadow: 0 0 4px rgb(142 2 134);
+}
+.chat-message-text p,
+.chat-cooked p {
+  color: #e7e9ea !important;
+}
+
+/* Reactions */
+.chat-message-reaction.reacted {
+  background: transparent !important;
+  border-color: #A200AD !important;
+}
+
+/* Cleanup Hover Highlights */
+.chat-message-content:hover,
+.chat-message-text:hover {
+  background-color: transparent !important;
+}
+.chat-message-container.-active .chat-message,
+.chat-message-container.is-selected .chat-message {
+  background-color: #000 !important;
+}
+
+/* ============================================================
+   CUSTOM EMOJIS
+   ============================================================ */
+.emoji.emoji-custom {
+  width: auto !important;
+  height: auto !important;
+  max-width: none !important;
+  max-height: none !important;
+  object-fit: contain !important;
+}
+/* Full size custom emojis in picker grid */
+.emoji-picker__section-emojis .emoji[src^="/uploads/default"] {
+  width: auto !important;
+  height: auto !important;
+  max-width: 64px !important;
+  max-height: 64px !important;
+  object-fit: contain !important;
+}
+/* Full size custom emojis in navigation tabs */
+.emoji-picker__sections-nav .emoji[src^="/uploads/default"] {
+  width: auto !important;
+  height: auto !important;
+  max-width: 32px !important;
+  max-height: 32px !important;
+  object-fit: contain !important;
+}
+
+/* Section order: funny first, star wars second */
+.emoji-picker__sections-nav {
+  display: flex;
+}
+.emoji-picker__sections-nav button[data-section="funny"] {
+  order: -2;
+}
+.emoji-picker__sections-nav button[data-section="star wars"] {
+  order: -1;
+}
+/* Funny tab icon */
+.emoji-picker__sections-nav button[data-section="funny"] img.emoji {
+  content: url('/uploads/default/original/1X/f7df589d383eae51760e6ce2c94fd7690c49325d.webp?v=15') !important;
+}
+/* Star Wars tab icon */
+.emoji-picker__sections-nav button[data-section="star wars"] img.emoji {
+  content: url('/uploads/default/original/1X/fe7cc9b2001ed3200cce33f03cc711b3f99ece4a.gif?v=15') !important;
+}
+
+/* Remove all scaling/enlarge effects on emoji picker */
+.emoji-picker__section-emojis .emoji,
+.emoji-picker__sections-nav .emoji,
+.emoji-picker__section-btn .emoji,
+.emoji-picker__section-btn.active .emoji,
+.emoji-picker__section-btn:hover .emoji,
+.emoji-picker__section-btn:focus .emoji,
+.emoji-picker__section-btn:active .emoji {
+  transform: none !important;
+  scale: 1 !important;
+}
+/* Remove purple hover background on emoji picker */
+.emoji-picker__section-btn:hover,
+.emoji-picker__section-btn.active:hover {
+  background: transparent !important;
+}
+
+.avatar-flair {
+  display: none !important;
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.custom-footer {
+    display: block; /* Show everywhere by default */
+    text-align: center;
+    padding: 20px 0;
+    color: #6e7781;
+}
+
+/* Hide the footer on the login and signup routes */
+.discourse-route-login .custom-footer,
+.discourse-route-users-login .custom-footer,
+.discourse-route-signup .custom-footer,
+.login-page .custom-footer,
+.signup-page .custom-footer {
+    display: none !important;
+}
+.custom-footer a,
+.custom-footer a:visited,
+.custom-footer a:hover,
+.custom-footer a:active {
+    color: #6e7781 !important;
+    text-decoration: underline !important;
+    text-decoration-thickness: 1.3px !important;
+    text-underline-offset: 2px !important;
+    text-decoration-color: #6e7781 !important;
+    background: transparent !important;
+    transition: none !important;
+  
+}
+
+/* ============================================================
+   LOGIN SCREEN
+   ============================================================ */
+.btn-social,
+.btn-social.google_oauth2,
+.btn-social.discord,
+.btn-social.passkey-login-button {
+  background-color: #000000 !important;
+  border: 1px solid #303437 !important;
+}
+.btn-social .btn-social-title,
+.btn-social .d-button-label,
+.btn-social {
+  color: #e7e9ea !important;
+}
+.btn-social svg {
+  fill: #e7e9ea !important;
+}
+.btn-social.google_oauth2 svg {
+  filter: grayscale(1) brightness(2);
+}
+.btn-social:hover {
+  background-color: #000000 !important;
+  border-color: #A200AD !important;
+}
+.signup-page-cta__login.btn-flat,
+.login-page-cta__signup.btn-flat {
+    background-color: transparent !important;
+}
+.signup-page-cta__login.btn-flat:hover,
+.login-page-cta__signup.btn-flat:hover {
+    background-color: transparent !important;
+    background: none !important;
+    box-shadow: none !important;
+}
+.signup-page-cta__login.btn-flat:hover .d-button-label,
+.login-page-cta__signup.btn-flat:hover .d-button-label {
+    color: #C1C4CD !important;
+    text-decoration: underline !important;
+    text-decoration-color: #C1C4CD !important;
+    text-underline-offset: 2px;
+}
+
+/* ============================================================
+   LOGO
+   ============================================================ */
+#site-text-logo {
+  display: none !important;
+}
+
+/* ============================================================
+   MAIN WEBSITE UI
+   ============================================================ */
+
+/* 1. Topic Titles & Navigation */
+.admin-site-settings-category-nav__item a,
+.edit-category-nav li a {
+    color: #A7AAB4 !important;
+}
+.admin-site-settings-category-nav__item a:hover,
+.admin-site-settings-category-nav__item a.active,
+.admin-site-settings-category-nav__item a.all_results,
+.edit-category-nav li:hover,
+.edit-category-nav li.active,
+.edit-category-nav li:hover a,
+.edit-category-nav li.active a {
+    background-color: #171717 !important;
+    color: #C1C4CD !important;
+}
+
+/* 2. Dropdowns & Select Kits */
+.select-kit .select-kit-row {
+    color: #A7AAB4 !important;
+}
+.select-kit .select-kit-row.is-highlighted,
+.select-kit-row.is-selected {
+    background-color: #171717 !important;
+    color: #C1C4CD !important;
+}
+.select-kit .select-kit-row.is-highlighted .name,
+.select-kit .select-kit-row.is-highlighted .count,
+.select-kit .select-kit-row.is-highlighted span,
+.select-kit-row.is-selected .name,
+.select-kit-row.is-selected .badge-category__name,
+.select-kit-row.is-highlighted .badge-category__name,
+.select-kit-row.is-selected .topic-count,
+.select-kit-row.is-highlighted .topic-count,
+.select-kit-row.is-highlighted .category-desc,
+.select-kit-row.is-selected .category-desc,
+.select-kit-row.is-highlighted .discourse-tag {
+    color: #C1C4CD !important;
+}
+
+/* 3. Specific UI Buttons */
+.btn.is-selected,
+.btn.is-selected:hover {
+    color: #C1C4CD !important;
+    background-color: #171717 !important;
+}
+.btn.is-selected .d-button-label {
+    color: #C1C4CD !important;
+}
+.notifications-tracking-btn:hover,
+.notifications-tracking-btn.active,
+.pinned-options-btn:hover,
+.pinned-options-btn.active {
+    color: #C1C4CD !important;
+}
+.notifications-tracking-btn:hover svg,
+.notifications-tracking-btn.active svg,
+.pinned-options-btn:hover svg,
+.pinned-options-btn.active svg {
+    color: #C1C4CD !important;
+    fill: #C1C4CD !important;
+}
+
+/* Cleanup / Hides */
+.composer-popup {
+    display: none !important;
+}
+
+/* ============================================================
+   POST FORMATTING
+   ============================================================ */
+.topic-body .cooked blockquote {
+    background-color: #171717 !important;
+    padding: 12px 20px !important;
+}
+.topic-body .cooked blockquote,
+.topic-body .cooked blockquote p {
+    color: #E7E9EA !important;
+}
+.topic-body .cooked blockquote * {
+    color: #E7E9EA !important;
+}
+
+/* Tag Count */
+.discourse-tag-count {
+  display: none !important;
+}
+
+.topic-category .badge-category__name {
+  text-decoration: none !important;
+}
+
+/* Quotes */
+aside.quote,
+aside.quote .title,
+.quote-title__text-content {
+    background-color: #171717 !important;
+}
+.quote-title__text-content a {
+    color: #E7E9EA !important;
+    font-weight: bold;
+}
+.quote-title__text-content > .badge-category__wrapper > .badge-category.--style-emoji > .badge-category__name,
+.quote-title__text-content > .badge-category__wrapper > .badge-category.--style-emoji > .emoji {
+    display: none !important;
+}
+
+/* ============================================================
+   COMPOSER
+   ============================================================ */
+.character-counts.more-required {
+    color: #C1C4CD !important;
+}
+.character-counts {
+    color: #C1C4CD !important;
+}
+
+/* ============================================================
+   SEARCH BUTTON
+   ============================================================ */
+#search-button {
+  background: none !important;
+}
+#search-button svg {
+  fill: #303437 !important;
+}
+#search-button:hover svg,
+.header-dropdown-toggle.search-dropdown.active #search-button svg,
+.search-input-wrapper #search-button svg,
+.searching #search-button svg {
+  fill: #A200AD !important;
+  background: none !important;
+}
+.search-icon:hover svg,
+.d-icon-sliders:hover,
+.btn:hover .d-icon-sliders {
+    fill: #C1C4CD !important;
+}
+.bulk-select:hover svg,
+.bulk-select:hover .d-icon-list-check,
+.btn:hover .d-icon-list-check,
+.d-icon-list-check:hover {
+    fill: #A200AD !important;
+}
+
+/* ============================================================
+   SEARCH MENU (Dropdown)
+   ============================================================ */
+/* Menu item text */
+.search-link .topic-title,
+.search-link .topic-title span,
+.search-menu-assistant-item .search-item-prefix {
+  color: #C1C4CD !important;
+}
+.search-link .first-line,
+.search-menu-assistant-item .label-suffix,
+.search-menu-assistant-item .search-item-slug {
+  color: #9197A1 !important;
+}
+.search-item-prefix {
+  font-weight: bold !important;
+}
+.search-item-slug,
+.search-item-slug .label-suffix {
+  font-weight: normal !important;
+}
+/* Menu item hover */
+.search-menu-assistant-item:hover,
+.search-link:hover,
+.search-result-topic .search-link:hover {
+  background-color: #171717 !important;
+}
+.search-link:hover .topic-title,
+.search-link:hover .topic-title span,
+.search-link:hover .first-line,
+.search-menu-assistant-item:hover .search-item-prefix {
+  color: #E7E9EA !important;
+}
+.search-link:hover .blurb,
+.search-link:hover .blurb__text,
+.search-link:hover .blurb__text span,
+.search-link:hover .blurb__separator,
+.search-link:hover .relative-date,
+.search-menu-assistant-item:hover .search-item-slug,
+.search-menu-assistant-item:hover .label-suffix {
+  color: #C1C4CD !important;
+}
+.search-link:hover .search-highlight,
+.search-link:hover b,
+.search-link:hover strong {
+  color: #E7E9EA !important;
+  font-size: inherit !important;
+}
+/* Filter navigation tips */
+.dropdown-menu__item.filter-navigation__tip-item {
+  background-color: transparent !important;
+  color: #C1C4CD !important;
+}
+.dropdown-menu__item.filter-navigation__tip-item:hover {
+  background-color: #171717 !important;
+}
+.dropdown-menu__item.filter-navigation__tip-item:hover .filter-navigation__tip-name {
+  color: #E7E9EA !important;
+}
+.dropdown-menu__item.filter-navigation__tip-item:hover .filter-navigation__tip-description {
+  color: #6e7781 !important;
+}
+
+/* ============================================================
+   SEARCH RESULTS PAGE (Full Page)
+   ============================================================ */
+/* Result titles */
+.fps-topic .topic-title,
+.fps-result .search-link .topic-title {
+    color: #C1C4CD !important;
+}
+/* Blurb text */
+.blurb,
+.blurb__text,
+.blurb__text span,
+.blurb__separator,
+.relative-date {
+  color: #6e7781 !important;
+}
+/* Search highlight */
+.search-highlight {
+  color: #E7E9EA !important;
+  font-weight: bold !important;
+  background-color: transparent !important;
+  font-size: inherit !important;
+  display: inline !important;
+}
+/* Result block hover - background removed, title only */
+.fps-result:hover,
+.fps-result:hover .search-link,
+.fps-result:hover .search-link.visited,
+.fps-topic:hover,
+.fps-topic .topic:hover {
+  background-color: transparent !important;
+  background: none !important;
+}
+
+.fps-result:hover .search-link .topic-title,
+.fps-result:hover .search-link.visited .topic-title {
+  text-decoration: underline !important;
+  text-underline-offset: 2px !important;
+}
+.fps-topic .search-link:hover .topic-title,
+.fps-result:hover .topic-title,
+.fps-result:hover .topic-title span {
+  color: #E7E9EA !important;
+  text-decoration: none;
+}
+
+
+/* ============================================================
+   SIDEBAR CLEANUP
+   ============================================================ */
+.sidebar-section-header .sidebar-section-header-button.btn-icon.btn-flat,
+.sidebar-footer-wrapper,
+.sidebar-section-wrapper.sidebar-section[data-section-name="tags"] {
+    display: none !important;
+}
+
+/* ============================================================
+   SUBSCRIPTIONS
+   ============================================================ */
+.section-column.discourse-subscriptions-confirmation-billing p {
+  font-size: 1em;
+}
+.section-column.discourse-subscriptions-confirmation-billing > h2,
+div.section-column:nth-of-type(2) > h2,
+h1 {
+  color: #9197A1 !important;
+}
+.user-secondary-navigation .action-list a:hover,
+.user-secondary-navigation .action-list a.active {
+  background: none !important;
+  color: #A200AD !important;
+}
+
+/* ============================================================
+   PRODUCT CARDS
+   ============================================================ */
+
+/* Product title labels */
+.product h2 {
+  display: inline-block !important;
+  padding: 8px 15px !important;
+  border-radius: 6px !important;
+  margin-top: 10px !important;
+  line-height: 1.4 !important;
+}
+/* S.I.C (Green) */
+.product:nth-of-type(1) h2 {
+  background-color: #5DFF52 !important;
+  color: #000000 !important;
+  font-size: 21px !important;
+  padding: 8px !important;
+}
+/* Flying Pink Hippos (Purple) */
+.product:nth-of-type(2) h2 {
+  background-color: #A200AD !important;
+  color: #000 !important;
+  font-size: 21px !important;
+  padding: 8px !important;
+}
+
+/* Compact image container */
+.product .product-description::before {
+  content: "";
+  display: block;
+  width: 100% !important;
+  max-width: 500px !important;
+  aspect-ratio: 1 / 1;
+  margin: 10px auto !important;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 8px;
+  border: 1px solid #444;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+/* Assign specific images */
+.product:nth-of-type(1) .product-description::before {
+  background-image: url("YOUR_IMAGE_URL_HERE");
+}
+.product:nth-of-type(2) .product-description::before {
+  background-image: url("YOUR_IMAGE_URL_HERE");
+}
+/* Text spacing */
+.product-description p {
+  margin-bottom: 8px !important;
+  font-size: 0.95em;
+  line-height: 1.4;
+}
+.product {
+  padding-bottom: 10px !important;
+  margin-bottom: 15px !important;
+}
+
+/* ============================================================
+   THUMBNAIL PLACEHOLDER
+   ============================================================ */
+.thumbnail-placeholder .d-icon-comments {
+  display: none;
+}
+
+/* ============================================================
+   PERIOD CHOOSER
+   ============================================================ */
+.period-chooser-row .period-title,
+.period-chooser-row .period-title .date-section,
+.period-chooser-header .selected-name {
+    font-size: 18px !important;
+    color: #C1C4CD !important;
+}
+.period-chooser-row .top-date-string,
+.period-chooser-header .top-date-string {
+    font-size: 16px !important;
+    color: #A7AAB4 !important;
+    margin-left: 8px;
+}
+.period-chooser-row:hover,
+.period-chooser-row.is-highlighted,
+.period-chooser-row.is-selected {
+    background-color: #171717 !important;
+}
+.period-chooser-row:hover .period-title,
+.period-chooser-row:hover .period-title .date-section,
+.period-chooser-row.is-highlighted .period-title,
+.period-chooser-row.is-selected .period-title,
+.period-chooser-header:hover .selected-name {
+    color: #E7E9EA !important;
+}
+.period-chooser-row:hover .top-date-string,
+.period-chooser-row.is-highlighted .top-date-string,
+.period-chooser-row.is-selected .top-date-string {
+    color: #C1C4CD !important;
+}
+svg.d-icon-angle-down,
+svg.angle-icon {
+    width: 0.8em !important;
+    height: 0.8em !important;
+    vertical-align: middle;
+    fill: #A7AAB4 !important;
+}
+.period-chooser-header:hover svg.d-icon-angle-down {
+    fill: #C1C4CD !important;
+}
+
+/* ============================================================
+   TOPIC LIST
+   ============================================================ */
+.discourse-tags {
+  display: none !important;
+}
+
+/* ============================================================
+   THUMBNAILS
+   ============================================================ */
+
+/* Thumbnail Overlay Background Color
+   Title / date / avatar bar on blog cards (td.main-link, td.activity, td.posters). */
+.topic-thumbnails-grid .topic-list-item,
+.topic-thumbnails-masonry .topic-list-item,
+.topic-list-item.has-thumbnail {
+    background-color: #000000 !important;
+}
+.topic-thumbnails-grid .topic-list-thumbnail,
+.topic-thumbnails-masonry .topic-list-thumbnail,
+.topic-list-item.has-thumbnail .topic-list-thumbnail {
+    background-color: #000000 !important;
+}
+.topic-thumbnails-grid .topic-list-item .main-link,
+.topic-thumbnails-grid .topic-list-item .activity,
+.topic-thumbnails-grid .topic-list-item .posters,
+.topic-thumbnails-masonry .topic-list-item .main-link,
+.topic-thumbnails-masonry .topic-list-item .activity,
+.topic-thumbnails-masonry .topic-list-item .posters,
+.topic-thumbnails-blog-style-grid .topic-list-item .main-link,
+.topic-thumbnails-blog-style-grid .topic-list-item .activity,
+.topic-thumbnails-blog-style-grid .topic-list-item .posters,
+.topic-thumbnails-grid td.main-link.topic-list-data,
+.topic-thumbnails-grid td.activity.topic-list-data,
+.topic-thumbnails-grid td.posters.topic-list-data,
+.topic-thumbnails-masonry td.main-link.topic-list-data,
+.topic-thumbnails-masonry td.activity.topic-list-data,
+.topic-thumbnails-masonry td.posters.topic-list-data {
+    background-color: #000000 !important;
+    background: #000000 !important;
+}
+.topic-thumbnails-grid .topic-list-thumbnail::after,
+.topic-thumbnails-masonry .topic-list-thumbnail::after,
+.topic-thumbnails-list .topic-list-thumbnail::after,
+.topic-thumbnails-minimal .topic-list-thumbnail::after,
+.topic-thumbnails-blog-style-grid .topic-list-thumbnail::after {
+    background: #000000 !important;
+    opacity: 0.55 !important;
+}
+/* Normal state */
+.topic-list .main-link a.title {
+    color: #e7e9ea !important;
+}
+/* Visited state — regular topics + Discourse .visited class on the row */
+.topic-list .main-link a.title:visited,
+.topic-list-item.visited .main-link a.title,
+.topic-list .raw-topic-link:visited,
+.topic-list-item.visited .raw-topic-link {
+    color: #6E7681 !important;
+}
+/* Thumbnail Layout */
+.topic-thumbnails-list .topic-list-item .main-link a.title,
+.topic-thumbnails-list .topic-list-item .main-link a.title:hover {
+    color: #e7e9ea !important;
+}
+.topic-thumbnails-list .topic-list-item .main-link a.title:visited,
+.topic-thumbnails-list .topic-list-item.visited .main-link a.title,
+.topic-thumbnails-list .topic-list-item .main-link a.title:visited:hover,
+.topic-thumbnails-list .topic-list-item.visited .main-link a.title:hover {
+    color: #6E7681 !important;
+}
+.topic-thumbnails-minimal .topic-list-item .main-link a.title {
+    color: #e7e9ea !important;
+    white-space: normal !important;
+}
+.topic-thumbnails-minimal .topic-list-item .main-link a.title:visited,
+.topic-thumbnails-minimal .topic-list-item.visited .main-link a.title {
+    color: #6E7681 !important;
+    white-space: normal !important;
+}
+/* Thumbnail Placeholder */
+.thumbnail-placeholder {
+    background: url('YOUR_IMAGE_URL_HERE') center/contain no-repeat;
+    background-size: 100;
+}
+
+.topic-thumbnails-minimal tr.topic-list-item {
+    align-items: flex-start !important;
+}
+
+.topic-thumbnails-minimal td.main-link.topic-list-data {
+    vertical-align: top !important;
+    padding-top: 0 !important;
+    margin-left: 0 !important;
+    min-width: 0 !important;
+    flex: 1 !important;
+}
+
+.topic-thumbnails-minimal .topic-list-thumbnail {
+    flex-shrink: 0 !important;
+    order: -1 !important;
+}
+/* ============================================================
+   EXCERPTS
+   ============================================================ */
+.topic-list .topic-excerpt {
+    color: #6e7781 !important;
+}
+.topic-list .topic-excerpt-more {
+    display: none !important;
+}
+
+/* ============================================================
+   USER MENU & NOTIFICATIONS
+   ============================================================ */
+
+/* 1. Base Icon Colors */
+.user-menu-button-all-notifications .d-icon,
+.user-menu-button-messages li .d-icon-envelope,
+.menu-tabs-container .user-menu-tab .d-icon-envelope,
+.menu-tabs-container .user-menu-tab .svg-icon {
+    color: #A9B0B4 !important;
+    fill: #A9B0B4 !important;
+}
+.user-menu .quick-access-panel li .item-label,
+.user-menu .quick-access-panel li .item-description {
+    color: #A9B0B4 !important;
+}
+
+/* 2. Hover & Active States */
+.user-menu .quick-access-panel li:hover,
+.user-notifications-list li:hover,
+.user-menu-button-all-notifications li:hover,
+.user-menu-button-messages li:hover {
+    background-color: #171717 !important;
+}
+.user-menu .quick-access-panel li:hover .item-label,
+.user-menu .quick-access-panel li:hover .item-description,
+.user-menu .quick-access-panel li:hover svg,
+.user-notifications-list li:hover .item-label,
+.user-notifications-list li:hover .item-description,
+.user-notifications-list li:hover span,
+.user-notifications-list li:hover .svg-icon,
+.user-menu-button-all-notifications li:hover .d-icon,
+.user-menu-button-messages li:hover .d-icon-envelope {
+    color: #C1C4CD !important;
+    fill: #C1C4CD !important;
+}
+
+/* 3. Sidebar Tab Interaction */
+.menu-tabs-container .user-menu-tab:hover .svg-icon,
+.menu-tabs-container .user-menu-tab.active .svg-icon,
+.menu-tabs-container .user-menu-tab:hover .d-icon-envelope,
+.menu-tabs-container .user-menu-tab.active .d-icon-envelope {
+    fill: #000000 !important;
+    color: #000000 !important;
+}
+.menu-tabs-container .user-menu-tab:hover,
+.menu-tabs-container .user-menu-tab.active {
+    background-color: transparent !important;
+    box-shadow: none !important;
+}
+
+/* ============================================================
+   NOTIFICATIONS
+   ============================================================ */
+.badge-notification.new-pms svg.d-icon-envelope {
+    fill: #000000 !important;
+    color: #000000 !important;
+    opacity: 1 !important;
+    transition: all 0.10s ease-in-out;
+}
+.badge-notification.new-pms:hover svg.d-icon-envelope {
+    opacity: 0.6 !important;
+    filter: brightness(2.5) !important;
+    cursor: pointer;
+}
+
+/* ============================================================
+   NOTIFICATION BADGE
+   ============================================================ */
+.user-menu-tab .badge-notification,
+.menu-tabs-container .user-menu-tab .badge-notification {
+    background-color: #A200AD !important;
+    color: #ffffff !important;
+}
+.user-menu-tab:hover .badge-notification,
+.user-menu-tab.active .badge-notification,
+.menu-tabs-container .user-menu-tab:hover .badge-notification,
+.menu-tabs-container .user-menu-tab.active .badge-notification {
+    background-color: #C1C4CD !important;
+    color: #000000 !important;
+}
+.user-notifications-list li.notification a .item-label,
+.user-notifications-list li.notification a .item-description,
+.user-notifications-list li.notification a .relative-date {
+    color: #A9B0B4;
+}
+.user-notifications-list li.notification a:hover {
+    background-color: #171717 !important;
+}
+.user-notifications-list li.notification a:hover .item-label,
+.user-notifications-list li.notification a:hover .item-description,
+.user-notifications-list li.notification a:hover .relative-date {
+    color: #C1C4CD;
+}
+.user-notifications-list li.notification a:hover svg {
+    fill: #C1C4CD;
+}
+
+/* ============================================================
+   Topic Link URLS
+   ============================================================ */
+   
+   /* Update the color of topic featured links */
+.topic-featured-link {
+  color: #9197A1 !important;
+  
+  /* Optional: Ensures the icon matches the text color */
+  .d-icon {
+    color: #9197A1;
+  }
+}
+
+
+
+/* Remove Foundation's new underline from Top Menu */
+.list-controls .nav-pills > li > a,
+.list-controls .nav-pills > li > a:hover,
+.list-controls .nav-pills > li.active > a,
+.list-controls .nav-pills > li.active > a:hover {
+    border-bottom: none !important;
+    text-decoration: none !important;
+    box-shadow: none !important;
+}
+.list-controls .nav-pills > li > a::after {
+    display: none !important;
+}
+
+/* Hide extra reply button in topic footer */
+.btn.btn-icon-text.btn-primary.create.topic-footer-button {
+    display: none !important;
+}
+
+/* Disable sticky scrolling avatars in posts */
+.topic-post.sticky-avatar .topic-avatar {
+    position: relative !important;
+    top: 0 !important;
+}
+
+/* Fix sidebar toggle vertical alignment */
+.btn-sidebar-toggle svg,
+.btn-sidebar-toggle .d-icon-bars {
+    position: relative !important;
+}
+
+/* Force Primary Buttons (like New Topic) to be transparent with gray hover */
+#create-topic,
+.list-controls button.btn-primary,
+.nav-pills button.btn-primary.create {
+    background-color: transparent !important;
+    color: #C1C4CD !important;
+    border: 1px solid rgb(87, 95, 99) !important;
+    border-radius: 4px !important;
+}
+#create-topic .d-button-label,
+.list-controls button.btn-primary .d-button-label,
+.nav-pills button.btn-primary.create .d-button-label {
+    color: #C1C4CD !important;
+}
+
+#create-topic:hover,
+.list-controls .btn-primary:hover,
+.nav-pills .btn-primary.create:hover {
+    background-color: #171717 !important; /* Standard gray hover */
+}
+
+#create-topic svg,
+.list-controls button.btn-primary svg,
+.nav-pills button.btn-primary.create svg {
+    fill: #C1C4CD !important;
+}
+
+/* Keep buttons and dropdowns transparent when actively clicked or opened */
+.btn:active,
+.btn-default:active,
+.btn-secondary:active,
+.btn.-expanded,
+.fk-d-menu__trigger.-expanded,
+.select-kit.is-expanded .select-kit-header,
+.header-dropdown-toggle.active,
+.dropdown-toggle.active {
+    background-color: transparent !important;
+}
+
+/* Force specific dropdowns and select-kits to use #171717 for hover background */
+.btn-default:hover,
+.btn-secondary:hover,
+.btn.-expanded:hover,
+.fk-d-menu__trigger.-expanded:hover,
+.select-kit .select-kit-header:hover,
+.select-kit .select-kit-header:focus,
+.select-kit.is-expanded .select-kit-header:hover,
+.dropdown-toggle:hover,
+.dropdown-toggle.active:hover {
+    background-color: #171717 !important;
+}
+
+/* Explicitly prevent #171717 hover on header icons, transparent buttons, and primary buttons */
+.header-dropdown-toggle:hover,
+.header-dropdown-toggle.active:hover,
+.btn-transparent:hover,
+.btn-flat:hover,
+.btn-icon:hover,
+.toggle-password-mask:hover,
+.show-advanced-search:hover {
+    background-color: transparent !important;
+}
+
+/* Exclude sidebar section headers from global button hover */
+.sidebar-section-header:hover,
+.sidebar-section-header-collapsable:hover {
+    background-color: transparent !important;
+}
+
+/* Fuchsia Primary Buttons (Log In, Sign Up, Reply, and Anchor Buttons) - Shaded Push Effect */
+button.btn-primary,
+a.btn-primary {
+    background-color: #A200AD !important;
+    color: #000000 !important;
+    border: none !important;
+}
+button.btn-primary .d-button-label,
+button.btn-primary .d-icon,
+button.btn-primary svg,
+a.btn-primary .d-button-label,
+a.btn-primary .d-icon,
+a.btn-primary svg {
+    color: #000000 !important;
+    fill: #000000 !important;
+    background-color: transparent !important;
+}
+button.btn-primary:hover,
+button.btn-primary:focus,
+a.btn-primary:hover,
+a.btn-primary:focus {
+    background-color: #A200AD !important;
+    text-shadow: 0.3px 0 0 #000, -0.3px 0 0 #000 !important; /* Crisp subtle weight without blur */
+    box-shadow: inset 0 3px 5px rgba(0,0,0,0.4) !important; /* Deep push without the dark overlay */
+}
+button.btn-primary:active,
+a.btn-primary:active {
+    background-color: #A200AD !important;
+    text-shadow: 0.6px 0 0 #000, -0.6px 0 0 #000 !important; /* Crisp deeper weight */
+    box-shadow: inset 0 5px 10px rgba(0,0,0,0.6) !important; /* Deeper push without the dark overlay */
+}
+
+/* Strip Fuchsia styling from Combo Dropdown Arrows */
+.btn-primary.d-combo-button-menu {
+    background-color: transparent !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+}
+.btn-primary.d-combo-button-menu svg {
+    fill: #C1C4CD !important;
+}
+.btn-primary.d-combo-button-menu:hover,
+.btn-primary.d-combo-button-menu.-expanded:hover {
+    background-color: #171717 !important;
+}
+
+/* Fix dropdown menu item active/hover states (like Drafts menu list) */
+.dropdown-menu li a:hover,
+.dropdown-menu li a:focus,
+.dropdown-menu li a.active,
+.dropdown-menu li button:hover,
+.dropdown-menu li button:focus,
+.dropdown-menu li button.active {
+    background-color: #171717 !important;
+}
+
+/* Hide Anonymous Reply Buttons */
+.toggle-anonymous,
+.anonymous-reply,
+.btn.anonymous-reply {
+    display: none !important;
+}
+
+/* Kill native purple/category focus borders on dropdown menus */
+.select-kit.is-expanded .select-kit-header,
+.select-kit .select-kit-header:focus,
+summary.select-kit-header:focus,
+.category-drop .select-kit-header,
+.tag-drop .select-kit-header {
+    border: 1px solid var(--primary-low-mid) !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+/* Active User Menu Tabs (Notifications, Bookmarks, Profile, etc) */
+.user-menu-tab.active,
+.user-menu-tab.active:hover {
+    background-color: transparent !important;
+}
+.user-menu-tab.active svg {
+    background-color: #A200AD !important;
+    fill: #000000 !important;
+}
+
+/* Remove left padding and shift left on suggested/latest topics title */
+.more-topics__list-title,
+#suggested-topics-title {
+    padding-left: 0 !important;
+    margin-left: -15px !important;
+    color: #A200AD !important;
+}
+
+/* Center the 'Browse more' bottom text */
+.more-topics__browse-more {
+    display: block !important;
+    text-align: center !important;
+    justify-content: center !important;
+}
+
+/* --- Dropdowns, Buttons, and Select-Kit Text Color --- */
+.select-kit .select-kit-header .selected-name .name,
+.select-kit .select-kit-header .selected-name .d-icon,
+.select-kit .select-kit-header .d-icon,
+.select-kit .select-kit-header,
+.select-kit .select-kit-row .name,
+.select-kit .select-kit-row .category-name,
+.select-kit .select-kit-row .d-icon,
+.badge-category__name,
+.badge-wrapper.bullet span.badge-category,
+.btn .d-button-label,
+.btn .d-icon,
+.btn svg,
+.login-button .d-button-label,
+.login-button .d-icon,
+#create-topic .d-icon,
+#create-topic svg,
+.create-topic-button .d-icon,
+.create-topic-button svg,
+.d-icon-far-pen-to-square,
+.nav-pills > li > a,
+.nav-pills > li > a svg,
+.nav-pills > li > a .d-icon,
+.sidebar-section-link-content-text,
+.select-kit .select-kit-header:hover .d-icon,
+.select-kit .select-kit-header:hover svg,
+.select-kit .select-kit-row:hover .name,
+.select-kit .select-kit-row:hover .d-icon,
+.dropdown-select-box-header:hover .d-icon,
+.dropdown-select-box-header:hover svg {
+    color: #C1C4CD !important;
+    fill: #C1C4CD !important;
+}
+
+/* --- Header Icons Hover (Fuchsia) --- */
+#toggle-hamburger-menu:hover .d-icon,
+#toggle-hamburger-menu:hover svg,
+.header-sidebar-toggle:hover .d-icon,
+.header-sidebar-toggle:hover svg,
+.btn-sidebar-toggle:hover .d-icon,
+.btn-sidebar-toggle:hover svg,
+.d-header .d-icon:hover,
+.d-header .d-icon-bars:hover {
+    color: #A200AD !important;
+    fill: #A200AD !important;
+}
+
+/* --- Mobile Sidebar Toggle Resting Color --- */
+#toggle-hamburger-menu .d-icon,
+#toggle-hamburger-menu svg,
+.header-sidebar-toggle .d-icon,
+.header-sidebar-toggle svg,
+.btn-sidebar-toggle .d-icon,
+.btn-sidebar-toggle svg {
+    color: #303437 !important;
+    fill: #303437 !important;
+}
+
+/* --- Nav Pills Hover Restore --- */
+.nav-pills > li > a:hover,
+.nav-pills > li > a:hover svg,
+.nav-pills > li > a:hover .d-icon {
+    color: #A200AD !important;
+    fill: #A200AD !important;
+}
+
+.nav-pills > li.active > a,
+.nav-pills > li > a.active,
+.nav-pills > li.active > a svg,
+.nav-pills > li > a.active svg,
+.nav-pills > li.active > a .d-icon,
+.nav-pills > li > a.active .d-icon {
+    color: #A200AD !important;
+    fill: #A200AD !important;
+    font-weight: bold !important;
+}
+
+
+
+
+
+/* Discourse Custom Wrap Tags */
+[data-wrap="fuchsia"] {
+  color: #A200AD;
+}
+
+/* Fix User Onebox Avatar */
+.onebox-body.user-onebox .aspect-image img.avatar {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+}
+
+.onebox-body.user-onebox .aspect-image {
+  width: 120px !important;
+  height: 120px !important;
+}
+

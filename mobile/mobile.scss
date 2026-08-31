@@ -1,0 +1,227 @@
+/* =============================================
+   MOBILE CSS
+   ============================================= */
+
+/* ============================================================
+   CATEGORY LIST
+   ============================================================ */
+.category-list-item {
+    margin: 0;
+}
+.category-name {
+    .emoji {
+        width: 1em !important;
+        height: 1em !important;
+    }
+}
+
+/* ============================================================
+   TYPOGRAPHY (FONT)
+   ============================================================ */
+body, p, h1, h2, h3, h4, h5, h6, .topic-title, .category-title, .d-header, .title {
+  font-family: Verdana, sans-serif !important;
+}
+.cooked,
+.topic-body,
+.post-contents {
+  font-size: 19px !important;
+}
+.d-editor-container .d-editor-textarea-wrapper textarea.d-editor-input {
+    font-family: Verdana, sans-serif !important;
+    font-size: 19px !important;
+}
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+
+/* 1. Base Icon Colors & Sizing */
+header .d-icon-thumbtack,
+header .d-icon-far-eye-slash,
+header .d-icon-envelope,
+header .topic-status.--closed svg,
+.d-icon-house,
+.d-icon-bars {
+    color: #303437 !important;
+    fill: #303437 !important;
+}
+.d-icon-bars,
+.d-icon-house {
+    font-size: 2.2em !important;
+}
+
+/* 2. Touch-Specific Behavior */
+html.discourse-touch {
+    .btn-sidebar-toggle,
+    #toggle-current-user.btn-flat {
+        background: transparent !important;
+        border: none !important;
+        box-shadow: none !important;
+        -webkit-tap-highlight-color: transparent !important;
+        outline: none !important;
+    }
+    header :is(.d-icon-thumbtack, .d-icon-envelope, .d-icon-house, .d-icon-bars):active {
+        color: #A200AD !important;
+        fill: #A200AD !important;
+        transition: color 0.1s ease, fill 0.1s ease;
+    }
+    #current-user .avatar {
+        filter: opacity(0.75) brightness(0.85) !important;
+    }
+    #current-user:active .avatar,
+    #toggle-current-user[aria-expanded="true"] .avatar {
+        filter: none !important;
+    }
+}
+
+/* 3. Header Cleanup */
+.d-header {
+    .topic-link > span,
+    .categories-wrapper,
+    .badge-category__wrapper {
+        display: none !important;
+    }
+}
+
+/* ============================================================
+   LOGIN PAGE
+   ============================================================ */
+body.login-page .d-header {
+    display: none;
+}
+.login-fullpage::before {
+    height: 115px;
+}
+.login-fullpage {
+    padding-top: 24px;
+
+    .login-welcome-header {
+        display: block;
+        text-align: center;
+        .login-title {
+            margin: 0 auto;
+            font-size: 1.5rem;
+        }
+    }
+    #login-form {
+        margin-top: 0.5rem;
+    }
+    .input-group #email-login-link.no-login-filled {
+        display: none;
+    }
+}
+
+/* ============================================================
+   MORE TOPICS
+   ============================================================ */
+
+
+/* ============================================================
+   POST FORMATTING
+   ============================================================ */
+/* Backup styles for if suggested topics are re-enabled */
+#suggested-topics-title {
+    color: #A200AD;
+    text-align: left;
+    padding-left: 0 !important;
+    margin-left: 0 !important;
+}
+
+/* ============================================================
+   SIDEBAR
+   ============================================================ */
+
+/* 1. Sidebar Width & Position */
+.revamped.menu-panel.slide-in {
+    width: 280px !important;
+    max-width: 80% !important;
+    left: 0 !important;
+    right: auto !important;
+    position: fixed !important;
+}
+
+/* 2. Touch Capability */
+html.discourse-touch {
+    .sidebar-container,
+    #d-sidebar,
+    .sidebar-sections,
+    .sidebar-section-link-wrapper .sidebar-row {
+        --tertiary-low: transparent !important;
+        --primary-low: transparent !important;
+        --d-sidebar-row-highlight-color: transparent !important;
+        background-color: transparent !important;
+    }
+    .sidebar-sections div,
+    .sidebar-sections a,
+    .avatar {
+        -webkit-tap-highlight-color: transparent !important;
+    }
+    .avatar:active {
+        filter: none !important;
+    }
+    .sidebar-section-link:active .sidebar-section-link-content-text {
+        color: #A200AD !important;
+    }
+    .sidebar-section-link:active .sidebar-section-link-prefix svg {
+        fill: #A200AD !important;
+        color: #A200AD !important;
+    }
+}
+
+/* 3. Sidebar Element Tweaks */
+.hamburger-panel .sidebar-section-wrapper {
+    margin-bottom: 0 !important;
+}
+.hamburger-panel .sidebar-section-content .sidebar-row {
+    height: 1.65rem !important;
+}
+
+/* 4. Base & Active/Selected State (Purple) */
+.sidebar-section-link .sidebar-section-link-content-text,
+.sidebar-section-header-wrapper .sidebar-section-header-text {
+    color: #9197A1 !important;
+}
+.sidebar-section-link-prefix svg,
+.sidebar-section-header-caret svg {
+    fill: #9197A1 !important;
+}
+
+.sidebar-section-link:is(.active, .exact-url-match) :is(.sidebar-section-link-content-text, svg, .emoji) {
+    color: #A200AD !important;
+    fill: #A200AD !important;
+}
+.sidebar-section-link:is(.active, .exact-url-match) {
+    border-left: none !important;
+    box-shadow: none !important;
+    background-color: transparent !important;
+}
+
+/* ============================================================
+   TOPIC LIST
+   ============================================================ */
+#group-quick-access {
+    .group-filters {
+        gap: 7px;
+
+        .group-filter-dot, .group-filter-dot::after {
+            width: 15px;
+            height: 15px;
+            border-radius: 8px;
+        }
+    }
+}
+.topic-title .title,
+.raw-topic-link {
+  font-size: 18px !important;
+}
+.category-description span {
+  font-size: 18px !important;
+}
+.subcategories {
+  font-size: 16px !important;
+}
+
+/* ============================================================
+   THUMBNAILS
+   ============================================================ */
+

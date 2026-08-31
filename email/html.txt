@@ -1,0 +1,52 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="%{html_lang}" xml:lang="%{html_lang}">
+  <head>
+    <meta http-equiv="Content-type" name="viewport" content="initial-scale=1.0, maximum-scale=1.0, user-scalable=no, width=device-width" />
+    %{dark_mode_meta_tags}
+    <!-- prevent ios zooming + autoscaling -->
+    <meta name="x-apple-disable-message-reformatting" />
+    <title></title>
+  </head>
+  <body>
+    <!--[if mso]>
+      <style type="text/css">
+        body, table, td, th, h1, h2, h3 { font-family: Arial, sans-serif !important; }
+      </style>
+    <![endif]-->
+    <div style='display: none'>%{email_preview}</div>
+    
+    <!-- Wrapper to apply general styling -->
+    <table width="100%" cellpadding="0" cellspacing="0" border="0" class="email-background">
+      <tr>
+        <td align="center">
+          <table class="email-wrapper" cellpadding="0" cellspacing="0" border="0" width="600">
+            <tr>
+              <td class="email-header">
+                <h1>Community</h1>
+              </td>
+            </tr>
+            <tr>
+              <td class="email-body">
+                %{email_content}
+              </td>
+            </tr>
+            <tr>
+              <td class="email-footer">
+                <p>&copy; 2026. All rights reserved.</p>
+                <p>You received this email because you are a registered user of our community.</p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+
+    <!-- prevent Gmail on iOS font size manipulation -->
+    <div style="display: none; white-space: nowrap; font: 17px verdana; line-height: 0;">
+      &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+      &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+      &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+    </div>
+    %{dark_mode_styles}
+  </body>
+</html>

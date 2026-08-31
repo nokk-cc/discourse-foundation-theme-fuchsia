@@ -1,0 +1,75 @@
+=========================================================
+Foundation THEME - CSS COLORS GUIDE
+=========================================================
+
+--- THE SIGNATURE ACCENT ---
+#A200AD (Fuchsia/Purple)
+Mostly used for: 
+- Primary call-to-action buttons (Log In, Sign Up, Reply)
+- Active text input borders and focus rings (search boxes, text areas)
+- The active topic timeline scroll handle
+- Active category/tag badges
+- Hover states on specific icon buttons
+
+--- THE BACKGROUNDS & HOVERS ---
+#000000 / #000 (Black)
+Mostly used for:
+- The absolute base background of the page
+- The text color inside of the Fuchsia primary buttons (previously, before changing to E7E9EA)
+- Text color when hovering over destructive red buttons
+
+#171717 (Deep Dark Gray)
+Mostly used for:
+- The background color of blockquotes and "User said:" quote containers
+- The hover background state for almost all standard outline buttons and dropdown menus
+
+#303437 (Dark Gray)
+Mostly used for:
+- The default icon color in the header (hamburger menu, house, search icon)
+- The inactive state for various UI elements and sidebar icons
+
+--- TEXT COLORS ---
+#E7E9EA (Crisp White/Silver)
+Mostly used for:
+- Main body text in posts
+- Text inside blockquotes
+- Text/icons inside the Fuchsia primary buttons
+
+#C1C4CD (Light Silver)
+Mostly used for:
+- Hover state text color for dropdown menus and list items
+- Secondary bright text
+
+#A7AAB4 / #9197A1 (Muted Mid-Gray)
+Mostly used for:
+- Default text color for items in dropdown menus
+- Sidebar navigation text (like the "archive" or "tumblr" links)
+- Unread notification counts and inactive subtle text
+
+--- BORDERS & OUTLINES ---
+rgb(87, 95, 99) (Also known as #575F63)
+Mostly used for:
+- The exact border color of the "New Topic" button to match standard dropdown borders
+- Outline colors for standard combo-box menus
+
+#444 (Standard Gray)
+Mostly used for:
+- Subtle borders on generic panels and boxes
+
+#22282A (Very Dark Gray/Blue)
+Mostly used for:
+- The vertical separator line between the sidebar and the main content area
+
+--- UTILITY & ALERT COLORS ---
+#B80000 (Crimson Red)
+Mostly used for:
+- The hover background color for dangerous/destructive actions (like the topic Admin Delete button)
+
+#5DFF52 (Bright Green)
+Mostly used for:
+- Success indicators or specific positive notification badges
+
+rgb(142, 2, 134) & #4b0246 (Deep Purple)
+Mostly used for:
+- Subtle borders and box-shadows around the Chat Drawer container
+

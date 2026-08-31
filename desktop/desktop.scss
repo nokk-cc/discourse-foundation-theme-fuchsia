@@ -1,0 +1,1256 @@
+/* =============================================
+   DESKTOP CSS
+   ============================================= */
+   
+   /* ============================================================
+   USERNAME STYLES
+   ============================================================ */
+/* Hover Glow (Applies to all usernames) */
+.names.trigger-user-card a:not(.user-group):hover,
+.names.trigger-user-card .full-name a:hover {
+    text-shadow: 2px 2px 2px #A200AD !important;
+    text-decoration: none !important;
+}
+
+/* Username Hover Glow */
+.chat-message-info__username__name:hover {
+  text-shadow: 2px 2px 2px #A200AD !important;
+  text-decoration: none !important;
+}
+
+
+/* ============================================================
+   ADMIN PANEL
+   ============================================================ */
+.admin-contents {
+    padding-left: 15px !important;
+    padding-right: 22px !important;
+}
+.categories-admin-dropdown .d-icon-angle-down {
+    color: #C1C4CD !important;
+    fill: #C1C4CD !important;
+}
+.categories-admin-dropdown:hover .d-icon-angle-down {
+    color: #303437 !important;
+    fill: #303437 !important;
+}
+.categories-admin-dropdown .select-kit-header:focus .d-icon-angle-down,
+.categories-admin-dropdown .select-kit-header:focus-within .d-icon-angle-down,
+.categories-admin-dropdown .select-kit-header[aria-expanded="true"] .d-icon-angle-down,
+details.categories-admin-dropdown[open] .d-icon-angle-down {
+    color: #C1C4CD !important;
+    fill: #C1C4CD !important;
+}
+.categories-admin-dropdown .select-kit-row .name,
+.categories-admin-dropdown .select-kit-row .desc {
+    color: #A7AAB4 !important;
+}
+.categories-admin-dropdown .select-kit-row.is-highlighted .name,
+.categories-admin-dropdown .select-kit-row.is-highlighted .desc,
+.categories-admin-dropdown .select-kit-row:hover .name,
+.categories-admin-dropdown .select-kit-row:hover .desc {
+    color: #C1C4CD !important;
+}
+.categories-admin-dropdown .select-kit-row.is-highlighted {
+    background-color: #171717 !important;
+}
+/* ============================================================
+   AVATARS
+   ============================================================ */
+
+/* 1. Global Avatar Sizing & Layout */
+/* Header & User Menu Avatars */
+#current-user .avatar,
+.d-header .avatar {
+    width: 40px !important;
+    height: 40px !important;
+}
+/* Post Stream Avatars */
+.post__row .topic-avatar .avatar {
+    width: 72px !important;
+    height: 72px !important;
+}
+/* General Small Avatars (Topic Lists, etc) */
+.avatar,
+.topic-avatar .avatar {
+    width: 32px !important;
+    height: 32px !important;
+}
+/* Profile / Preferences Large Avatars */
+.user-profile-avatar > .avatar,
+.control-group.pref-avatar > .controls > .avatar {
+    width: 100px !important;
+    height: 100px !important;
+}
+/* User Card / Modal Avatars */
+.user-card .card-huge-avatar {
+    width: 120px !important;
+    height: 120px !important;
+    border-radius: 50% !important;
+    overflow: hidden !important;
+}
+.user-card .avatar {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+}
+
+/* 2. User Card & Profile Tweaks */
+.user-card .own-avatar-pencil {
+    display: none !important;
+}
+
+/* Hide local time row */
+.user-card .card-row:has(.local-time) {
+    display: none !important;
+}
+
+.post-avatar,
+.topic-avatar {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+.post-avatar {
+    margin-top: 10px !important;
+}
+
+/* 3. Avatar Hover Effects */
+.avatar:hover,
+.card-huge-avatar:hover,
+.user-card-avatar:hover,
+.user-profile-avatar:hover .avatar {
+    filter: invert(100%) !important;
+    transition: filter 0.10s ease-in-out;
+    cursor: pointer;
+}
+.avatar:hover,
+.user-card-avatar:hover {
+    background-color: transparent !important;
+}
+
+/* 4. Misc Cleanup */
+.topic-list-item .posters.topic-list-data .avatar {
+    width: 26px !important;
+    height: 26px !important;
+}
+#user-content .topic-list-body .topic-list-data.posters img.avatar {
+    width: 32px !important;
+    height: 32px !important;
+    object-fit: cover !important;
+    border-radius: 50%;
+}
+.primary {
+    margin-top: 5px !important;
+}
+.badge-info .avatar { width: 48px !important; height: 48px !important; }
+.badge-info .user-image-inner { width: 48px; height: 48px; }
+
+/* ============================================================
+   CATEGORY LIST
+   ============================================================ */
+td.category {
+  padding: 6px !important;
+}
+.category-title-link,
+.category-title-link .category-name,
+.category-title-link .badge-category__name {
+  color: #e7e9ea !important;
+  text-decoration: none !important;
+  border-bottom: none !important;
+}
+.category-description > div > span {
+  color: #6e7781 !important;
+  font-size: 18px !important;
+}
+.subcategories .badge-category__name {
+  color: #9197A1 !important;
+  text-decoration: none !important;
+  border-bottom: none !important;
+}
+
+/* ============================================================
+   TOPIC LIST (INDEX)
+   ============================================================ */
+.topic-list .link-top-line a.title,
+.topic-list .raw-topic-link {
+  color: #e7e9ea !important;
+  text-decoration: none !important;
+}
+.topic-list .link-bottom-line .badge-category__name {
+  color: #9197A1 !important;
+}
+
+/* Stubborn Title-Wrapper Fix */
+.title-wrapper .topic-category a.badge-category__wrapper,
+.title-wrapper .topic-category a.badge-category__wrapper .badge-category,
+.title-wrapper .topic-category a.badge-category__wrapper .badge-category__name,
+.title-wrapper .topic-category a.badge-category__wrapper .emoji {
+  text-decoration: none !important;
+  text-decoration-line: none !important;
+  border: none !important;
+  border-bottom: 0 !important;
+  box-shadow: none !important;
+  background: none !important;
+  display: inline-flex !important;
+  align-items: center;
+}
+.title-wrapper h1 a.fancy-title,
+.title-wrapper h1 a.fancy-title:hover {
+  text-decoration: none !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+}
+.title-wrapper .badge-category__wrapper::before,
+.title-wrapper .badge-category__wrapper::after,
+.title-wrapper .badge-category__name::before,
+.title-wrapper .badge-category__name::after {
+  display: none !important;
+  content: none !important;
+}
+
+/* ============================================================
+   EMBEDS & ONEBOXES
+   ============================================================ */
+
+/* Twitter/X */
+aside.onebox.twitterstatus {
+  max-width: 345px !important;
+  width: 100% !important;
+  border: 1px solid #5c5c5c !important;
+  padding: 15px !important;
+  background-color: transparent !important;
+  margin-left: 0 !important;
+  overflow: hidden !important;
+}
+aside.onebox.twitterstatus .tweet-video,
+aside.onebox.twitterstatus .tweet-images img,
+aside.onebox.twitterstatus .aspect-image-full-size {
+  max-width: 100% !important;
+  height: auto !important;
+}
+.twitter-tweet.twitter-tweet-rendered {
+  max-width: 345px !important;
+  margin-left: 0 !important;
+}
+
+/* Video Embeds */
+.video-placeholder-container,
+.video-placeholder-wrapper,
+.lazy-video-wrapper,
+.video-container {
+  max-width: 690px !important;
+  width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: auto !important;
+}
+.lazy-video-wrapper iframe,
+.lazy-video-wrapper video {
+  width: 100% !important;
+  max-width: 690px !important;
+  height: auto !important;
+  aspect-ratio: 16 / 9 !important;
+  margin: 0 !important;
+  display: block !important;
+}
+
+/* General Oneboxes */
+.onebox.allowlistedgeneric,
+aside.onebox {
+  box-sizing: border-box !important;
+  max-width: 690px !important;
+  width: 100% !important;
+  padding: 12px !important;
+  margin: 10px 0 !important;
+  display: block !important;
+  border: 1px solid #5c5c5c !important;
+  border-radius: 5px !important;
+  background-color: transparent !important;
+}
+.onebox-body {
+  display: block !important;
+  padding: 0 !important;
+}
+.onebox-body img.thumbnail {
+  float: left !important;
+  margin-right: 15px !important;
+  margin-bottom: 5px !important;
+  max-width: 150px !important;
+  height: auto !important;
+}
+.onebox-body::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Spotify */
+iframe[src*="spotify.com"] {
+    max-width: 450px !important;
+    width: 100% !important;
+    height: 80px !important;
+    border-radius: 12px !important;
+    border: none !important;
+    overflow: hidden !important;
+    box-shadow: 0 0 0 1px #000000 !important;
+    outline: 2px solid #000000 !important;
+    outline-offset: -1px;
+}
+aside.onebox.spotify-onebox {
+    max-width: 450px !important;
+}
+
+/* ============================================================
+   DROPDOWNS & FILTERS
+   ============================================================ */
+.dropdown-menu__item.filter-navigation__tip-item {
+    background-color: transparent !important;
+}
+.filter-navigation__tip-name {
+    color: #C1C4CD !important;
+}
+.filter-navigation__tip-description {
+    color: #A7AAB4 !important;
+}
+.dropdown-menu__item.filter-navigation__tip-item:hover {
+    background-color: #171717 !important;
+}
+.dropdown-menu__item.filter-navigation__tip-item:hover .filter-navigation__tip-name {
+    color: #E7E9EA !important;
+}
+.dropdown-menu__item.filter-navigation__tip-item:hover .filter-navigation__tip-description,
+.dropdown-menu__item.filter-navigation__tip-item:hover span.filter-navigation__tip-description {
+    color: #C1C4CD !important;
+}
+
+/* ============================================================
+   TYPOGRAPHY
+   ============================================================ */
+body, p, h1, h2, h3, h4, h5, h6, .topic-title, .category-title, .d-header, .title {
+  font-family: Verdana, sans-serif !important;
+}
+.cooked,
+.topic-body,
+.post-contents {
+  font-size: 20px !important;
+}
+.d-editor-container .d-editor-textarea-wrapper textarea.d-editor-input {
+    font-family: Verdana, sans-serif !important;
+    font-size: 20px !important;
+}
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+
+/* Participants */
+.topic-header-participants {
+  display: none !important;
+}
+
+/* Toggle/Home Pull */
+.header-sidebar-toggle,
+.btn-sidebar-toggle {
+    margin-left: -19px !important;
+}
+.title--minimized.title {
+  margin-left: -16px;
+}
+.d-header > .wrap,
+.d-header > .wrap > .contents {
+  margin-top: 0px !important;
+}
+.custom-search-banner-wrap.welcome-banner__wrap {
+  margin-top: -10px !important;
+}
+.btn-sidebar-toggle {
+  position: absolute;
+  left: -19px;
+  top: 0;
+  bottom: 0;
+  margin-top: auto !important;
+  margin-bottom: auto !important;
+  height: 35px; /* Ensures it has a center point */
+  padding: 0;
+  transition: left 0.3s ease;
+}
+.sidebar-closed .btn-sidebar-toggle {
+  left: 50%;
+  transform: translateX(-50%);
+}
+.home-logo-wrapper-outlet .title--minimized a {
+  padding-left: 45px;
+}
+.home-logo-wrapper-outlet {
+  margin-bottom: 4px;
+}
+.d-header .panel {
+  margin-right: 0 !important;
+  padding-right: 0 !important;
+  margin-bottom: -8px !important;
+  margin-top: -8px !important;
+}
+.d-header .icons.d-header-icons {
+  margin-right: 0 !important;
+  padding-right: 0 !important;
+}
+header.d-header {
+    padding-right: 0px !important;
+}
+
+/* Topic Status Icons */
+.two-rows.extra-info .title-wrapper {
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+  margin-top: 0 !important;
+}
+.topic-statuses {
+  margin-left: 0px !important;
+  margin-top: -2px !important;
+}
+
+/* Toggle Color */
+.btn-sidebar-toggle {
+  background: none !important;
+}
+.btn-sidebar-toggle .d-icon-bars,
+.btn-sidebar-toggle svg {
+  fill: #303437 !important;
+  color: #303437 !important;
+}
+.btn-sidebar-toggle:hover,
+.btn-sidebar-toggle[aria-expanded="true"] {
+  background: none !important;
+}
+.btn-sidebar-toggle:hover .d-icon-bars,
+.btn-sidebar-toggle:hover svg,
+.btn-sidebar-toggle[aria-expanded="true"] .d-icon-bars,
+.btn-sidebar-toggle[aria-expanded="true"] svg {
+  fill: #A200AD !important;
+  color: #A200AD !important;
+}
+
+/* Pins */
+header .d-icon-thumbtack,
+header .d-icon-far-eye-slash,
+header .d-icon-thumbtack.unpinned {
+  color: #303437 !important;
+}
+header .d-icon-thumbtack:hover,
+header .d-icon-far-eye-slash:hover,
+header .d-icon-thumbtack.unpinned:hover {
+  color: #A200AD !important;
+}
+header .d-icon-envelope {
+  color: #303437 !important;
+}
+header .d-icon-envelope:hover {
+  color: #A200AD !important;
+}
+
+/* Lock/Unlock */
+header .topic-status.--closed svg {
+  color: #303437 !important;
+}
+header .topic-status.--closed:hover svg {
+  color: #A200AD !important;
+}
+
+/* House & Bars Icons */
+.d-icon-house,
+.d-icon-bars {
+  color: #303437 !important;
+}
+.d-header .home-logo-wrapper-outlet .title a svg.d-icon-house { padding-bottom: 1px !important; }
+.d-icon-house:hover,
+.d-icon-bars:hover {
+  color: #A200AD !important;
+}
+
+/* Avatar Mask */
+#current-user .avatar {
+  filter: opacity(0.95) brightness(0.9) !important;
+}
+#current-user .avatar:hover {
+  filter: opacity(1) brightness(1.5) !important;
+}
+#toggle-current-user.btn-flat,
+#toggle-current-user.btn-flat:hover,
+#toggle-current-user.btn-flat:focus {
+  background: none !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+/* Header Cleanup */
+.d-header .topic-link > span,
+.d-header .categories-wrapper,
+.d-header .badge-category__wrapper,
+.d-header .badge-category__name,
+.d-header .emoji {
+  display: none !important;
+}
+
+/* Move Icons to the Left */
+.header-buttons .home-button,
+.header-buttons .header-dropdown-toggle.home,
+.header-buttons .header-dropdown-toggle:has(.d-icon-house),
+.header-buttons .header-dropdown-toggle:has(.d-icon-thumbtack) {
+    order: -1 !important;
+    margin-right: 5px !important;
+}
+.header-buttons .header-dropdown-toggle:has(.d-icon-house) {
+    order: -2 !important;
+    margin-left: 5px !important;
+}
+#search-button,
+#toggle-notifications,
+#toggle-current-user {
+    order: 1 !important;
+}
+.home-logo-wrapper-outlet .d-icon-house {
+  width: 32px !important;
+  height: 32px !important;
+}
+
+/* Icon Hover Colors */
+.header-contents:hover .d-icon-list-check,
+.header-contents:focus .d-icon-list-check,
+.directory-table__column-header:hover .d-icon-list-check {
+    color: #A200AD !important;
+    fill: #A200AD !important;
+}
+
+/* Header Spacing */
+.d-header .wrap {
+  max-width: none !important;
+  padding: 0 40px !important;
+}
+.d-header > .wrap {
+  padding-left: 45px !important;
+  padding-right: 45px !important;
+}
+.d-header > .wrap > .contents {
+  padding: 0 !important;
+  margin: 0 !important;
+  max-width: none !important;
+}
+.d-header,
+.d-header .wrap,
+.d-header .contents {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+  padding-right: 15px !important;
+}
+
+
+/* ============================================================
+   MENU / ICON COLORS
+   ============================================================ */
+
+/* 1. Dropdown Items - Base State */
+.dropdown-menu__item .btn .d-button-label,
+.dropdown-menu__item .btn svg,
+.notifications-tracking-btn__label,
+.notifications-tracking-btn__description {
+    color: #A7AAB4 !important;
+    fill: #A7AAB4 !important;
+}
+
+/* 2. Hover States */
+.dropdown-menu__item .btn:hover,
+.dropdown-menu__item .btn:focus,
+.dropdown-menu__item .btn:active {
+    background-color: #171717 !important;
+}
+.dropdown-menu__item .btn:hover .d-button-label,
+.dropdown-menu__item .btn:hover svg,
+.dropdown-menu__item .btn:focus .d-button-label,
+.dropdown-menu__item .btn:focus svg {
+    color: #C1C4CD !important;
+    fill: #C1C4CD !important;
+}
+
+/* 3. Red Delete Items */
+.dropdown-menu__item.topic-admin-delete .btn:hover,
+.dropdown-menu__item .btn.popup-menu-btn-danger:hover {
+    background-color: #B80000 !important;
+}
+.dropdown-menu__item.topic-admin-delete .btn:hover .d-button-label,
+.dropdown-menu__item.topic-admin-delete .btn:hover svg,
+.dropdown-menu__item .btn.popup-menu-btn-danger:hover .d-button-label,
+.dropdown-menu__item .btn.popup-menu-btn-danger:hover svg {
+    color: #000000 !important;
+    fill: #000000 !important;
+}
+
+/* 4. Tracking / Notification Buttons */
+.dropdown-menu .dropdown-menu__item button.notifications-tracking-btn:hover,
+.dropdown-menu .dropdown-menu__item button.notifications-tracking-btn.-selected {
+    background-color: #171717 !important;
+}
+.dropdown-menu .dropdown-menu__item button.notifications-tracking-btn:hover .notifications-tracking-btn__label,
+.dropdown-menu .dropdown-menu__item button.notifications-tracking-btn:hover .notifications-tracking-btn__description,
+.dropdown-menu .dropdown-menu__item button.notifications-tracking-btn:hover .notifications-tracking-btn__icons svg {
+    color: #C1C4CD !important;
+    fill: #C1C4CD !important;
+}
+
+/* ============================================================
+   MORE TOPICS
+   ============================================================ */
+
+/* 1. Container */
+.more-topics__container {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    max-width: 1110px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    display: block !important;
+    width: 100% !important;
+}
+
+
+
+/* 3. Browse More Section */
+.more-topics__browse-more {
+    color: #e7e9ea !important;
+    font-weight: normal !important;
+    margin-top: 10px;
+}
+.more-topics__browse-more a {
+    color: #9197A1 !important;
+    text-decoration: none !important;
+    font-weight: normal !important;
+}
+
+/* 4. Unread and New Links */
+.more-topics__browse-more > [href*="/unread"],
+.more-topics__browse-more > [href*="/new"] {
+    color: #A200AD !important;
+}
+
+/* 5. Category Badge Styling */
+.more-topics__browse-more .badge-category__name {
+    color: #9197A1 !important;
+    font-size: 0.8em;
+    font-weight: normal !important;
+}
+.more-topics__browse-more .badge-category.--style-emoji {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.3em;
+}
+.more-topics__browse-more .badge-category.--style-emoji .emoji {
+    width: 0.8em !important;
+    height: 0.8em !important;
+    vertical-align: middle;
+}
+
+/* ============================================================
+   POST FORMATTING & LAYOUT
+   ============================================================ */
+
+/* 1. Global & Layout */
+.badge.new-posts.badge-notification,
+.topic-count,
+.composer .category-desc,
+.select-kit-row .category-desc {
+    display: none !important;
+}
+.navigation-container { padding-top: 6px !important; }
+.container.posts { padding-left: 40px !important; padding-right: 0 !important; }
+.title-wrapper { padding-top: 0 !important; padding-left: 40px !important; }
+#topic-title.container { margin: 0 !important; padding: 0 !important; }
+#topic-title h1 { padding-bottom: 5px !important; padding-top: 0 !important; }
+.topic-category { padding-bottom: 1px !important; padding-left: 3px !important; }
+
+/* 2. Categories, Tags & Topic Lists */
+.badge-category.--style-emoji .badge-category__name { font-size: 16px !important; }
+.topic-list .link-top-line a.title,
+.topic-list .raw-topic-link,
+.main-link .title.raw-link.raw-topic-link,
+a.fancy-title {
+    padding-left: 0 !important;
+    margin-left: 0 !important;
+    color: #e7e9ea !important;
+}
+
+/* 3. Post Body Layout */
+.topic-post .topic-body {
+    flex: 1 1 auto !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin-right: 130px !important;
+    margin-left: 30px !important;
+    box-sizing: border-box !important;
+    float: none !important;
+}
+.cooked {
+    width: 100% !important;
+    display: block !important;
+    padding: 0 0 0 15px !important;
+    box-sizing: border-box !important;
+}
+.cooked a, .cooked a:visited, .post-contents p a, .topic-body .cooked p a {
+    text-decoration: none !important;
+    border-bottom: none !important;
+    box-shadow: none !important;
+}
+.post-contents p, .topic-body .cooked p, .topic-body .cooked { color: #e7e9ea !important; }
+
+/* 4. Navigation & Timeline */
+.topic-navigation {
+    padding-right: 45px !important;
+    margin: 0 !important;
+}
+.timeline-handle { background-color: #A200AD !important; }
+.timeline-container .topic-timeline .timeline-scrollarea { border-color: #A200AD !important; }
+.timeline-container { transform: translateX(10px) !important; }
+
+/* 5. Footer & Suggested Topics */
+#topic-footer-buttons,
+.topic-status-info,
+.topic-above-footer-buttons-outlet.presence,
+.topic-timer-info {
+    margin-left: 115px !important;
+}
+/* Nuke full-width native borders and phantom pseudo-element borders */
+.topic-status-info,
+.topic-map section,
+.topic-above-footer-buttons-outlet,
+.topic-bottom,
+#topic-bottom,
+.post-stream,
+.topic-area,
+.topic-post,
+.topic-post article,
+.topic-timer-info {
+    border: none !important;
+    box-shadow: none !important;
+}
+.topic-map::before,
+.topic-map::after,
+.topic-status-info::before,
+.topic-status-info::after,
+.topic-post::before,
+.topic-post::after {
+    border: none !important;
+    display: none !important;
+}
+.topic-map section {
+    margin: 0 !important;
+}
+
+/* Re-draw borders strictly on the shifted containers */
+.topic-status-info {
+    border-top: 1px solid var(--primary-low) !important;
+}
+.topic-map { 
+    border-top: 1px solid var(--primary-low) !important;
+    border-bottom: 1px solid var(--primary-low) !important;
+}
+.topic-map { 
+    margin-left: 75px !important; 
+    padding-left: 0 !important; 
+}
+ul.post-links {
+    margin-left: -20px !important;
+}
+.reviewable-item { margin-left: 75px !important; }
+.topic-above-footer-buttons-outlet.presence {
+  height: 10px !important;
+  min-height: 10px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+.signup-cta.alert.alert-info {
+    margin-left: 40px !important;
+}
+a[href="/latest"] {
+    color: #A200AD !important;
+    font-weight: bold;
+}
+.post__menu-area.post-menu-area {
+    padding-left: 0 !important;
+}
+.post-controls.collapsed {
+    padding-left: 15px !important;
+}
+.buttons .btn:hover,
+.btn.insert-quote:hover,
+.btn.quote-edit-label:hover,
+.btn.copy-quote:hover {
+    background: transparent !important;
+    background-color: transparent !important;
+    color: #A200AD !important;
+    box-shadow: none !important;
+}
+.buttons .btn:hover svg,
+.btn.insert-quote:hover svg,
+.btn.quote-edit-label:hover svg,
+.btn.copy-quote:hover svg {
+    fill: #A200AD !important;
+    color: #A200AD !important;
+}
+
+/* ============================================================
+   SIDEBAR
+   ============================================================ */
+
+/* 1. Global Layout & Spacing */
+.sidebar-container {
+    background-color: #000000 !important;
+}
+.sidebar-sections {
+    margin: 0 !important;
+    padding: 5px 10px 10px 5px !important;
+}
+
+/* 2. Kill Purple Box & Row Spacing */
+.sidebar-section-link,
+.sidebar-section-link.sidebar-row {
+    background: transparent !important;
+    box-shadow: none !important;
+    outline: none !important;
+    transition: none !important;
+    height: 1.65rem !important;
+    display: flex !important;
+    align-items: center !important;
+}
+.sidebar-section-link:hover,
+.sidebar-section-link:active,
+.sidebar-section-link:focus,
+.sidebar-section-header-wrapper {
+    background: transparent !important;
+}
+.sidebar-section-link:not(.sidebar-section-hover-button)::before,
+.sidebar-section-link:not(.sidebar-section-hover-button)::after {
+    display: none !important;
+}
+
+/* 3. Header Text & Icon Fixes */
+.sidebar-section-header-text {
+    font-size: 14px !important;
+    color: #9197A1 !important;
+    white-space: nowrap !important;
+    overflow: visible !important;
+    padding-right: 20px !important;
+    display: inline-block !important;
+    font-weight: 400 !important;
+}
+.sidebar-section-header-wrapper {
+    width: auto !important;
+    max-width: none !important;
+    display: flex !important;
+    align-items: center !important;
+}
+.sidebar-section-link-prefix svg,
+.sidebar-section-header-caret svg {
+    fill: #9197A1 !important;
+    color: #9197A1 !important;
+}
+
+/* 4. Category Link Specific Sizing */
+.sidebar-section-link.sidebar-row[data-link-name="all-categories"] .sidebar-section-link-prefix.icon svg {
+    width: 1em !important;
+    height: 1em !important;
+}
+.sidebar-section-link.sidebar-row[data-link-name="all-categories"] .sidebar-section-link-content-text {
+    font-size: 16px !important;
+}
+#sidebar-section-content-categories .sidebar-section-link {
+    padding-left: 5px !important;
+}
+
+/* 5. Hover & Active States */
+.sidebar-section-link .sidebar-section-link-content-text,
+.sidebar-section-header-wrapper .sidebar-section-header-text {
+    color: #9197A1 !important;
+    font-weight: 400 !important;
+}
+.sidebar-section-link:hover .sidebar-section-link-content-text,
+.sidebar-section-link:hover .sidebar-section-link-prefix svg,
+.sidebar-section-header-wrapper:hover .sidebar-section-header-text,
+.sidebar-section-header-wrapper:hover .sidebar-section-header-caret svg {
+    color: #A200AD !important;
+    fill: #A200AD !important;
+    font-weight: 400 !important;
+}
+.sidebar-section-link.active .sidebar-section-link-content-text,
+.sidebar-section-link.exact-url-match .sidebar-section-link-content-text {
+    color: #A200AD !important;
+    font-weight: 700 !important;
+}
+.sidebar-section-link.active .sidebar-section-link-prefix svg,
+.sidebar-section-link.exact-url-match .sidebar-section-link-prefix svg {
+    fill: #A200AD !important;
+    color: #A200AD !important;
+    stroke: #A200AD !important;
+    stroke-width: 0.6px !important;
+}
+.sidebar-section-link-suffix.unread svg {
+    fill: #A200AD !important;
+    stroke: none !important;
+}
+
+/* 6. General Icon/Emoji/Text */
+.sidebar-section-link-prefix.icon svg {
+    width: 1em !important;
+    height: 1em !important;
+}
+.sidebar-section-link-prefix.emoji > .emoji.prefix-emoji {
+    width: 1em !important;
+    height: 1em !important;
+}
+.sidebar-section-header-wrapper.sidebar-row,
+.sidebar-section-header-wrapper.sidebar-row .sidebar-section-header-collapsable {
+    padding-top: 2px !important;
+    padding-bottom: 2px !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    min-height: 0 !important;
+    height: auto !important;
+}
+
+/* 7. Hover Buttons (The Dots) */
+button.sidebar-section-hover-button.btn-flat {
+    background: transparent !important;
+    box-shadow: none !important;
+    outline: none !important;
+    display: flex !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+.sidebar-section-hover-button svg {
+    fill: #9197A1 !important;
+    color: #9197A1 !important;
+}
+.sidebar-section-hover-button:hover svg {
+    fill: #A200AD !important;
+    color: #A200AD !important;
+}
+.sidebar-section-link-wrapper {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+}
+
+/* ============================================================
+   THUMBNAIL LAYOUT
+   ============================================================ */
+.topic-list-thumbnail.has-thumbnail {
+  float: left !important;
+  margin: 0 15px 5px 0 !important;
+}
+.topic-list .topic-excerpt {
+  display: inline !important;
+}
+.main-link.topic-list-data::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+/* ============================================================
+   TOPIC LIST GENERAL
+   ============================================================ */
+
+/* Posts/Views/Activity Column Hover Cleanup */
+.topic-list-data.posts.sortable.sorting.num,
+.topic-list-data.posts.sortable.sorting.num > button,
+.topic-list-data.posts.sortable.sorting.num:hover,
+.topic-list-data.posts.sortable.sorting.num > button:hover,
+.topic-list-data.posts.sortable.num,
+.topic-list-data.posts.sortable.num > button,
+.topic-list-data.posts.sortable.num:hover,
+.topic-list-data.posts.sortable.num > button:hover,
+.topic-list-data.views.sortable.num,
+.topic-list-data.views.sortable.num > button,
+.topic-list-data.views.sortable.num:hover,
+.topic-list-data.views.sortable.num > button:hover,
+.topic-list-data.activity.sortable.num,
+.topic-list-data.activity.sortable.num > button,
+.topic-list-data.activity.sortable.num:hover,
+.topic-list-data.activity.sortable.num > button:hover {
+  background: none !important;
+}
+
+.topic-list .link-bottom-line .badge-category__wrapper {
+  display: inline-block !important;
+}
+.navigation-container.category-navigation {
+    padding-top: 8px !important;
+}
+.topic-list-body tr.topic-list-item {
+  padding: 2px 0 !important;
+}
+.topic-list-body td {
+  padding: 2px 4px !important;
+  vertical-align: middle !important;
+}
+.link-top-line,
+.link-bottom-line {
+  margin: 2px 0 !important;
+}
+.topic-title .title,
+.raw-topic-link {
+  font-size: 16px !important;
+}
+#main-outlet,
+.container,
+.wrap,
+.list-container {
+  max-width: none !important;
+  width: 100% !important;
+  padding: 0 15px !important;
+  box-sizing: border-box !important;
+  margin: 0 !important;
+}
+.fancy-title,
+.fancy-title a {
+  color: #e7e9ea !important;
+}
+.topic-navigation-outlet.no-answer {
+  display: none !important;
+}
+.slow-mode-heading > span:nth-of-type(1) {
+  font-size: 14px !important;
+  margin-left: 75px !important;
+}
+article.small-action {
+  margin-left: 75px !important;
+}
+#main-outlet-wrapper.wrap {
+  display: flex !important;
+  gap: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+#main-outlet {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+.badge-category.--style-emoji {
+  font-size: 1.5em;
+}
+.badge-category.--style-emoji .emoji {
+  width: 1.1em !important;
+  height: 1.1em !important;
+}
+.category-text-title > .category-name .badge-category__name {
+  font-size: 0.8em;
+  border-bottom: 3px solid transparent;
+}
+.category-text-title > .category-name .badge-category__name:hover {
+  border-bottom-color: #e7e9ea;
+}
+.subcategories {
+  font-size: 17px !important;
+}
+.category-description span {
+  font-size: 17px !important;
+}
+.topic-category .badge-category.--style-emoji {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.3em;
+}
+.topic-category .badge-category__name {
+  font-size: 0.8em;
+  border-bottom: 2px solid transparent;
+}
+
+/* ============================================================
+   TOPIC LIST #2
+   ============================================================ */
+#main-outlet #list-area {
+  margin-right: 0 !important;
+  padding-right: 0px !important;
+}
+#main-outlet {
+  margin-right: 0 !important;
+  padding-right: 0px !important;
+}
+th.topic-list-data.default {
+    padding-left: 0 !important;
+}
+
+/* ============================================================
+   TOPIC LIST #3
+   ============================================================ */
+
+/* Topic List & Titles */
+.topic-list .link-top-line a.title,
+.topic-list .raw-topic-link,
+.main-link a.title,
+.topic-list .main-link .raw-topic-link,
+.latest-topic-list-item .title,
+.latest-topic-list-item a.title,
+.latest-topic-list-item .raw-topic-link {
+    font-size: 18px !important;
+    color: #e7e9ea !important;
+    text-decoration: none !important;
+    opacity: 1 !important;
+}
+.topic-list .link-top-line a.title:visited,
+.topic-list .raw-topic-link:visited,
+.main-link a.title:visited,
+.topic-list .main-link .raw-topic-link:visited,
+.topic-list-item.visited .link-top-line a.title,
+.topic-list-item.visited .raw-topic-link,
+.topic-list-item.visited .main-link a.title,
+.latest-topic-list-item.visited .title,
+.latest-topic-list-item.visited a.title,
+.latest-topic-list-item.visited .raw-topic-link {
+    color: #6E7681 !important;
+}
+
+/* Categories & Emojis */
+.topic-list .link-bottom-line .badge-category.--style-emoji .emoji {
+    width: 0.65em !important;
+    height: 0.65em !important;
+    vertical-align: text-bottom !important;
+}
+.topic-list .link-bottom-line .badge-category__name {
+    font-size: 16px !important;
+}
+.badge-category.--style-emoji .emoji,
+.category-title-link .badge-category.--style-emoji .emoji {
+    width: 1em !important;
+    height: 1em !important;
+    vertical-align: text-bottom !important;
+}
+.category-title-link .badge-category__name,
+.category-title-link .category-text-title {
+    font-size: 22px !important;
+}
+.category .subcategories .emoji {
+    width: 0.9em !important;
+    height: 0.9em !important;
+}
+.category .subcategories .badge-category__name {
+    font-size: 18px !important;
+}
+
+/* Sidebar & Header Panels */
+.sidebar-section-link-prefix .emoji.prefix-emoji {
+    width: 1.3em !important;
+    height: 1.3em !important;
+    vertical-align: text-bottom !important;
+}
+.sidebar-section-link-content-text {
+    font-size: 18px !important;
+}
+
+/* ============================================================
+   USER LIST / DIRECTORY
+   ============================================================ */
+
+/* 1. Base State */
+.directory-table__column-header .header-contents,
+.directory-table__column-header .header-contents .text {
+    color: #A9B0B4 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+/* 2. Icon Logic */
+.directory-table__column-header .header-contents svg,
+.directory-table__column-header .header-contents svg use {
+    fill: currentColor !important;
+    color: inherit !important;
+}
+
+/* 3. Hover State */
+.directory-table__column-header .header-contents:hover,
+.directory-table__column-header .header-contents:hover .text {
+    color: #C1C4CD !important;
+    background-color: transparent !important;
+}
+
+/* 4. Focus/Active */
+.directory-table__column-header .header-contents:focus .text {
+    color: #C1C4CD !important;
+}
+
+/* 5. Purple Box Killer */
+.directory-table__column-header,
+.directory-table__column-header .header-contents,
+.directory-table__column-header button {
+    outline: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    background-color: transparent !important;
+}
+.directory-table__column-header .header-contents:focus-visible,
+.directory-table__column-header .header-contents:active {
+    outline: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+}
+.directory-table__column-header[aria-sort] .header-contents,
+.directory-table__column-header.is-sortable .header-contents {
+    background-color: transparent !important;
+}
+
+/* ============================================================
+   WELCOME BANNER
+   ============================================================ */
+.welcome-banner__title {
+  position: relative;
+  display: inline-block;
+  color: #fff;
+  left: 50%;
+  transform: translate(-50%, -20px);
+  animation: fadeIn 2s forwards;
+  font-size: 26px !important;
+  font-weight: bold !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+  letter-spacing: 2px !important;
+  padding-bottom: 110px;
+  padding-top: 6px;
+  margin-bottom: 0;
+}
+.welcome-banner__title::before {
+  content: "";
+  display: block;
+  width: 115px;
+  height: 115px;
+  background-image: url('YOUR_IMAGE_URL_HERE');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  cursor: pointer;
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.welcome-banner__title:hover::before {
+  filter: brightness(0) saturate(100%) invert(98%) sepia(12%) saturate(7475%) hue-rotate(60deg) brightness(102%) contrast(104%);
+}
+.custom-search-banner-wrap.welcome-banner__wrap,
+.below-site-header-outlet .welcome-wrapper {
+  padding-bottom: 30px !important;
+  margin-bottom: 0 !important;
+}
+.custom-search-banner-wrap.welcome-banner__wrap {
+  margin-top: 0 !important;
+  padding-top: 20px !important;
+}
+
+/* --- Welcome Banner Padding Fix --- */
+.welcome-banner {
+    padding: 0 !important;
+}
+
+.custom-search-banner-wrap,
+.welcome-banner__wrap {
+    padding: 20px !important;
+}
+
+
+
